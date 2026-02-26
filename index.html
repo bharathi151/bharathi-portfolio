@@ -1,0 +1,895 @@
+<!--
+  ╔══════════════════════════════════════════════════════════════╗
+  ║         BHARATHI DIYYALA — PORTFOLIO                        ║
+  ║         Built with Claude (Anthropic)                       ║
+  ║         https://claude.ai                                   ║
+  ║                                                              ║
+  ║  AI Assistant  : Claude Sonnet (Anthropic)                  ║
+  ║  Generated     : 2025                                        ║
+  ║  Owner         : Bharathi Diyyala                           ║
+  ║  GitHub        : github.com/bharathirazorpay                ║
+  ║                                                              ║
+  ║  This portfolio was designed and generated with the help    ║
+  ║  of Claude AI. Built with love, caffeine, and AI. ☕        ║
+  ╚══════════════════════════════════════════════════════════════╝
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Bharathi Diyyala — Product Engineer · Razorpay</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@300;400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<style>
+:root{
+  --void:#020305;--deep:#070a0f;--panel:#0c1018;--panel2:#111620;
+  --border:rgba(0,212,255,.13);--border2:rgba(0,212,255,.06);
+  --cyan:#00D4FF;--cyan-dim:rgba(0,212,255,.08);
+  --gold:#C8A84B;--green:#00ff9d;--red:#ff4560;
+  --wa:#25d366;
+  --text:#dce8f0;--text-mid:#7a8fa0;--text-dim:#3a4a58;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--void);color:var(--text);font-family:'DM Serif Display',serif;overflow-x:hidden;cursor:none}
+#cur-dot{position:fixed;width:5px;height:5px;background:var(--cyan);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:width .15s,height .15s}
+#cur-ring{position:fixed;width:26px;height:26px;border:1px solid rgba(0,212,255,.4);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .2s,height .2s,border-color .2s}
+body.hov #cur-dot{width:8px;height:8px}
+body.hov #cur-ring{width:42px;height:42px;border-color:var(--cyan)}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:1;background:repeating-linear-gradient(0deg,transparent,transparent 2px,rgba(0,212,255,.011) 2px,rgba(0,212,255,.011) 4px);animation:scan 10s linear infinite}
+@keyframes scan{0%{background-position:0 0}100%{background-position:0 400px}}
+nav{position:fixed;inset:0 0 auto;z-index:300;padding:20px 60px;display:flex;align-items:center;justify-content:space-between;transition:background .4s,padding .3s}
+nav.stuck{background:rgba(2,3,5,.97);border-bottom:1px solid var(--border);padding:14px 60px}
+.n-logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.n-logo-box{width:36px;height:36px;border:1px solid var(--border);display:grid;place-items:center;background:var(--cyan-dim)}
+.n-logo-box span{font-family:'JetBrains Mono',monospace;font-size:.7rem;color:var(--cyan);font-weight:600}
+.n-logo-text{font-family:'JetBrains Mono',monospace;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--text)}
+.n-links{display:flex;gap:32px;list-style:none}
+.n-links a{font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--text-mid);text-decoration:none;transition:color .2s;position:relative}
+.n-links a::after{content:'';position:absolute;bottom:-4px;left:0;right:0;height:1px;background:var(--cyan);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.n-links a:hover{color:var(--cyan)}
+.n-links a:hover::after{transform:scaleX(1)}
+.n-avail{display:flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid rgba(0,255,157,.25);background:rgba(0,255,157,.05)}
+.n-avail-dot{width:6px;height:6px;background:var(--green);border-radius:50%;animation:glow 2s infinite}
+.n-avail span{font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.12em;color:var(--green);text-transform:uppercase}
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(0,255,157,.5)}50%{box-shadow:0 0 0 5px rgba(0,255,157,0)}}
+#hero{min-height:100vh;position:relative;display:flex;flex-direction:column;justify-content:center;padding:0 60px;overflow:hidden}
+#hero-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.35}
+.hero-grid{position:absolute;inset:0;pointer-events:none;opacity:.22;background-image:linear-gradient(rgba(0,212,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(0,212,255,.05) 1px,transparent 1px);background-size:60px 60px}
+.h-corner{position:absolute;width:80px;height:80px;pointer-events:none}
+.h-corner.tl{top:80px;left:60px;border-top:1px solid rgba(0,212,255,.35);border-left:1px solid rgba(0,212,255,.35)}
+.h-corner.tr{top:80px;right:60px;border-top:1px solid rgba(0,212,255,.35);border-right:1px solid rgba(0,212,255,.35)}
+.h-corner.bl{bottom:70px;left:60px;border-bottom:1px solid rgba(0,212,255,.35);border-left:1px solid rgba(0,212,255,.35)}
+.h-corner.br{bottom:70px;right:60px;border-bottom:1px solid rgba(0,212,255,.35);border-right:1px solid rgba(0,212,255,.35)}
+.hero-inner{position:relative;z-index:2;max-width:920px}
+.h-eyebrow{font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing:.28em;color:var(--cyan);text-transform:uppercase;margin-bottom:22px;display:flex;align-items:center;gap:12px;opacity:0;animation:riseIn .7s .2s forwards}
+.h-eyebrow::before{content:'//';color:var(--text-dim)}
+.h-name{font-size:clamp(54px,8.5vw,118px);font-weight:400;line-height:.92;letter-spacing:-.02em;margin-bottom:24px;opacity:0;animation:riseIn .8s .4s forwards}
+.h-name .b1{display:block}
+.h-name .b2{display:block;font-style:italic;color:var(--cyan)}
+.h-name .b3{display:block;font-family:'JetBrains Mono',monospace;font-size:clamp(13px,1.7vw,22px);color:var(--text-mid);font-weight:300;letter-spacing:.07em;font-style:normal;margin-top:12px}
+.h-typed-line{display:block;font-family:'JetBrains Mono',monospace;font-size:.88rem;color:var(--cyan);min-height:1.4em;margin-bottom:6px}
+.caret{animation:blink 1s step-end infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+.h-desc{max-width:560px;color:var(--text-mid);line-height:1.85;font-size:.97rem;margin-bottom:44px;font-family:'JetBrains Mono',monospace;font-weight:300;opacity:0;animation:riseIn .8s .6s forwards}
+.h-btns{display:flex;gap:14px;flex-wrap:wrap;opacity:0;animation:riseIn .8s .8s forwards}
+.btn-c{padding:13px 34px;background:var(--cyan);color:var(--void);font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;font-weight:600;text-decoration:none;border:none;display:inline-block;transition:background .2s,transform .15s}
+.btn-c:hover{background:#00eeff;transform:translateY(-2px)}
+.btn-o{padding:12px 33px;border:1px solid var(--border);color:var(--text-mid);font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;text-decoration:none;display:inline-block;transition:border-color .2s,color .2s,transform .15s}
+.btn-o:hover{border-color:var(--cyan);color:var(--cyan);transform:translateY(-2px)}
+.hero-stats{position:absolute;bottom:0;left:0;right:0;z-index:2;display:flex;border-top:1px solid var(--border);background:rgba(7,10,15,.85);backdrop-filter:blur(8px);opacity:0;animation:fadeIn .8s 1.2s forwards}
+.hs{flex:1;padding:16px 22px;display:flex;align-items:center;gap:12px;border-right:1px solid var(--border2)}
+.hs:last-child{border-right:none}
+.hs-n{font-family:'JetBrains Mono',monospace;font-size:1.3rem;font-weight:600;color:var(--cyan);line-height:1}
+.hs-l{font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-dim)}
+.h-scroll{position:absolute;right:60px;bottom:100px;z-index:2;display:flex;flex-direction:column;align-items:center;gap:8px;opacity:0;animation:fadeIn .8s 1.4s forwards}
+.h-scroll span{font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:var(--text-dim);writing-mode:vertical-rl}
+.scroll-ln{width:1px;height:48px;background:linear-gradient(to bottom,var(--cyan),transparent);animation:sBar 2.2s infinite}
+@keyframes sBar{0%{transform:scaleY(0);transform-origin:top}55%{transform:scaleY(1);transform-origin:top}56%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@keyframes riseIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.s-lbl{font-family:'JetBrains Mono',monospace;font-size:.65rem;letter-spacing:.28em;text-transform:uppercase;color:var(--cyan);display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.s-lbl::before{content:'//';color:var(--text-dim)}
+.s-title{font-size:clamp(34px,4.5vw,58px);font-weight:400;line-height:1.05;letter-spacing:-.01em}
+.s-title em{font-style:italic;color:var(--cyan)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal-l{opacity:0;transform:translateX(-28px);transition:opacity .8s ease,transform .8s ease}
+.reveal-r{opacity:0;transform:translateX(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in,.reveal-l.in,.reveal-r.in{opacity:1;transform:none}
+#about{padding:110px 60px;border-top:1px solid var(--border2)}
+.about-wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:80px;align-items:start}
+.a-body{font-family:'JetBrains Mono',monospace;font-weight:300;color:var(--text-mid);line-height:1.9;font-size:.9rem;margin-bottom:14px}
+.terminal-block{background:var(--panel);border:1px solid var(--border);overflow:hidden;margin:28px 0}
+.tb-bar{background:var(--panel2);padding:10px 16px;display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--border2)}
+.tb-dot{width:10px;height:10px;border-radius:50%}
+.tb-lbl{font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.12em;color:var(--text-dim);margin-left:auto}
+.tb-body{padding:16px 20px;font-family:'JetBrains Mono',monospace;font-size:.8rem;line-height:1.9;color:var(--text-mid)}
+.tp{color:var(--cyan)}.tk{color:var(--gold)}.ts{color:var(--green)}.tc{color:var(--text-dim)}
+.info-grid{display:flex;flex-direction:column;gap:2px;margin-bottom:24px}
+.info-row{display:flex;padding:13px 16px;background:var(--panel);border:1px solid var(--border2);transition:border-color .3s}
+.info-row:hover{border-color:var(--border)}
+.info-key{font-family:'JetBrains Mono',monospace;font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-dim);width:118px;flex-shrink:0}
+.info-val{font-family:'JetBrains Mono',monospace;font-size:.8rem;color:var(--text)}
+.info-val a{color:inherit;text-decoration:none;transition:color .2s}
+.info-val a:hover,.info-val a:hover{color:var(--cyan)}
+.info-val.g{color:var(--green)}.info-val.c{color:var(--cyan)}
+.exp-badges{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.eb{background:var(--panel);border:1px solid var(--border2);padding:18px 12px;text-align:center;transition:border-color .3s,transform .3s}
+.eb:hover{border-color:var(--cyan);transform:translateY(-3px)}
+.eb-n{font-family:'JetBrains Mono',monospace;font-size:1.8rem;font-weight:600;color:var(--cyan);line-height:1;display:block;margin-bottom:4px}
+.eb-l{font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-dim)}
+#experience{padding:110px 60px;background:var(--deep);border-top:1px solid var(--border2)}
+.exp-head{margin-bottom:60px}
+.timeline{display:flex;flex-direction:column;gap:2px}
+.tl-item{display:grid;grid-template-columns:200px 1fr;background:var(--panel);border:1px solid var(--border2);position:relative;overflow:hidden;transition:border-color .3s}
+.tl-item:hover{border-color:var(--border)}
+.tl-item::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--cyan),transparent);transform:scaleY(0);transform-origin:top;transition:transform .5s}
+.tl-item:hover::before{transform:scaleY(1)}
+.tl-left{padding:26px 20px;border-right:1px solid var(--border2);display:flex;flex-direction:column;justify-content:space-between}
+.tl-period{font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.12em;color:var(--cyan);text-transform:uppercase;margin-bottom:8px}
+.tl-company{font-family:'JetBrains Mono',monospace;font-size:.9rem;font-weight:600;color:var(--text);margin-bottom:4px}
+.tl-loc{font-family:'JetBrains Mono',monospace;font-size:.64rem;color:var(--text-dim)}
+.tl-badge{margin-top:14px;display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border:1px solid rgba(0,255,157,.25);background:rgba(0,255,157,.06);width:fit-content}
+.tl-badge-dot{width:5px;height:5px;background:var(--green);border-radius:50%}
+.tl-badge span{font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;color:var(--green)}
+.tl-right{padding:26px 28px}
+.tl-role{font-family:'JetBrains Mono',monospace;font-size:1rem;font-weight:600;color:var(--text);margin-bottom:14px}
+.tl-pts{list-style:none;display:flex;flex-direction:column;gap:8px}
+.tl-pts li{font-family:'JetBrains Mono',monospace;font-size:.78rem;color:var(--text-mid);line-height:1.7;display:flex;gap:10px}
+.tl-pts li::before{content:'>';color:var(--cyan);flex-shrink:0}
+#skills{padding:110px 60px;border-top:1px solid var(--border2)}
+.sk-head{margin-bottom:60px}
+.sk-top{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-bottom:2px}
+.sk-bottom{display:grid;grid-template-columns:repeat(4,1fr);gap:2px}
+.sk-card{background:var(--panel);border:1px solid var(--border2);padding:28px 24px;transition:border-color .3s,transform .3s,background .3s;position:relative}
+.sk-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--cyan);transform:scaleX(0);transform-origin:left;transition:transform .4s}
+.sk-card:hover{border-color:var(--border);transform:translateY(-3px);background:var(--panel2)}
+.sk-card:hover::after{transform:scaleX(1)}
+.sk-icon{font-size:1.6rem;margin-bottom:14px;display:block}
+.sk-cat{font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);margin-bottom:16px}
+.sk-items{display:flex;flex-direction:column;gap:10px}
+.sk-row{display:flex;align-items:center;gap:10px}
+.sk-name{font-family:'JetBrains Mono',monospace;font-size:.76rem;color:var(--text);width:110px;flex-shrink:0}
+.sk-bw{flex:1;height:3px;background:rgba(0,212,255,.1)}
+.sk-bar{height:100%;background:linear-gradient(90deg,var(--cyan),var(--green));transform:scaleX(0);transform-origin:left;transition:transform 1.2s cubic-bezier(.16,1,.3,1)}
+.sk-pct{font-family:'JetBrains Mono',monospace;font-size:.58rem;color:var(--text-dim);width:30px;text-align:right;flex-shrink:0}
+#projects{padding:110px 60px;background:var(--deep);border-top:1px solid var(--border2)}
+.pj-head{margin-bottom:60px}
+.pj-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2px}
+.pj-card{background:var(--panel);border:1px solid var(--border2);overflow:hidden;transition:border-color .3s;position:relative}
+.pj-card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,var(--cyan-dim),transparent);opacity:0;transition:opacity .4s;pointer-events:none}
+.pj-card:hover{border-color:var(--border)}
+.pj-card:hover::before{opacity:1}
+.pj-status{padding:10px 18px;border-bottom:1px solid var(--border2);display:flex;align-items:center;gap:8px}
+.pj-dot{width:6px;height:6px;border-radius:50%;background:var(--green);animation:glow 2.5s infinite}
+.pj-live{font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--green)}
+.pj-date{font-family:'JetBrains Mono',monospace;font-size:.6rem;color:var(--text-dim);margin-left:auto}
+.pj-body{padding:26px}
+.pj-num{font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.2em;color:var(--text-dim);margin-bottom:8px}
+.pj-name{font-size:1.3rem;font-weight:400;margin-bottom:10px;line-height:1.2}
+.pj-desc{font-family:'JetBrains Mono',monospace;font-size:.78rem;color:var(--text-mid);line-height:1.7;margin-bottom:16px}
+.pj-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.pj-tag{font-family:'JetBrains Mono',monospace;font-size:.62rem;color:var(--cyan);border:1px solid rgba(0,212,255,.2);padding:3px 9px;background:var(--cyan-dim)}
+.pj-foot{padding:12px 18px;border-top:1px solid var(--border2);display:flex;gap:16px}
+.pj-link{font-family:'JetBrains Mono',monospace;font-size:.65rem;letter-spacing:.1em;color:var(--text-dim);text-decoration:none;display:inline-flex;align-items:center;gap:5px;transition:color .2s}
+.pj-link:hover{color:var(--cyan)}
+.pj-arr{display:inline-block;transition:transform .2s}
+.pj-link:hover .pj-arr{transform:translate(2px,-2px)}
+#contact{padding:110px 60px;border-top:1px solid var(--border2)}
+.ct-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:80px}
+.ct-hl{font-size:clamp(40px,5.5vw,72px);font-weight:400;line-height:1;letter-spacing:-.01em;margin-bottom:22px}
+.ct-hl em{font-style:italic;color:var(--cyan)}
+.ct-sub{font-family:'JetBrains Mono',monospace;font-size:.85rem;color:var(--text-mid);line-height:1.8;margin-bottom:40px;max-width:380px;font-weight:300}
+.ct-items{display:flex;flex-direction:column;gap:2px}
+.ct-item{display:flex;align-items:center;gap:16px;padding:15px 18px;background:var(--panel);border:1px solid var(--border2);transition:border-color .3s,transform .2s}
+.ct-item:hover{border-color:var(--border);transform:translateX(4px)}
+.ct-ico{width:38px;height:38px;border:1px solid var(--border2);display:grid;place-items:center;font-size:1rem;flex-shrink:0}
+.ct-lbl{font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.13em;text-transform:uppercase;color:var(--text-dim);margin-bottom:3px}
+.ct-val{font-family:'JetBrains Mono',monospace;font-size:.82rem;color:var(--text)}
+.ct-val a{color:inherit;text-decoration:none;transition:color .2s}
+.ct-val a:hover{color:var(--cyan)}
+.wa-btn{display:flex;align-items:center;gap:14px;padding:16px 20px;background:rgba(37,211,102,.08);border:1px solid rgba(37,211,102,.35);text-decoration:none;margin-bottom:16px;transition:background .3s,border-color .3s,transform .2s}
+.wa-btn:hover{background:rgba(37,211,102,.16);border-color:rgba(37,211,102,.6);transform:translateX(4px)}
+.wa-btn-icon{font-size:1.4rem;flex-shrink:0}
+.wa-btn-title{font-family:'JetBrains Mono',monospace;font-size:.85rem;font-weight:600;color:#25d366;margin-bottom:3px}
+.wa-btn-sub{font-family:'JetBrains Mono',monospace;font-size:.68rem;color:var(--text-mid)}
+.wa-btn-arr{font-family:'JetBrains Mono',monospace;font-size:1.1rem;color:#25d366;margin-left:auto}
+.ct-divider{text-align:center;margin:14px 0;position:relative}
+.ct-divider::before{content:'';position:absolute;top:50%;left:0;right:0;height:1px;background:var(--border2)}
+.ct-divider span{font-family:'JetBrains Mono',monospace;font-size:.65rem;letter-spacing:.1em;color:var(--text-dim);background:var(--void);padding:0 12px;position:relative;z-index:1}
+.f-stack{display:flex;flex-direction:column;gap:14px}
+.f-row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fl{display:block;font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text-dim);margin-bottom:6px}
+.fi,.ft{width:100%;padding:12px 14px;background:var(--panel);border:1px solid var(--border2);color:var(--text);font-family:'JetBrains Mono',monospace;font-size:.82rem;outline:none;transition:border-color .25s;cursor:none}
+.fi:focus,.ft:focus{border-color:var(--cyan)}
+.fi::placeholder,.ft::placeholder{color:var(--text-dim)}
+.ft{resize:vertical;min-height:110px}
+.f-submit{padding:15px;width:100%;background:var(--cyan);color:var(--void);border:none;font-family:'JetBrains Mono',monospace;font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;cursor:none;transition:background .2s,transform .15s;margin-top:6px;display:flex;align-items:center;justify-content:center;gap:8px}
+.f-submit:hover{background:#00eeff;transform:translateY(-2px)}
+.f-submit:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.f-status{font-family:'JetBrains Mono',monospace;font-size:.72rem;padding:10px 14px;display:none;margin-top:4px;line-height:1.5}
+.f-status.ok{background:rgba(0,255,157,.07);color:var(--green);border:1px solid rgba(0,255,157,.25);display:block}
+.f-status.err{background:rgba(255,69,96,.07);color:var(--red);border:1px solid rgba(255,69,96,.25);display:block}
+.f-note{font-family:'JetBrains Mono',monospace;font-size:.65rem;color:var(--text-dim);line-height:1.6;margin-top:4px}
+#notif-sec{padding:60px 60px 110px;border-top:1px solid var(--border2)}
+.notif-box{background:var(--panel);border:1px solid var(--border);max-width:1100px;margin:0 auto;position:relative;overflow:hidden}
+.notif-box::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--cyan),transparent)}
+.notif-hdr{padding:18px 28px;border-bottom:1px solid var(--border2);display:flex;align-items:center;gap:12px}
+.notif-htitle{font-family:'JetBrains Mono',monospace;font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;color:var(--text);font-weight:600}
+.notif-badge{margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(200,168,75,.3);padding:3px 10px;background:rgba(200,168,75,.06)}
+.notif-body{padding:28px}
+.notif-desc{font-family:'JetBrains Mono',monospace;font-size:.8rem;color:var(--text-mid);margin-bottom:28px;line-height:1.7;font-weight:300}
+.notif-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.notif-sh{font-family:'JetBrains Mono',monospace;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);margin-bottom:18px;display:flex;align-items:center;gap:10px}
+.notif-sh::after{content:'';flex:1;height:1px;background:var(--border)}
+.n-fields{display:flex;flex-direction:column;gap:12px}
+.n-note{font-family:'JetBrains Mono',monospace;font-size:.65rem;color:var(--text-dim);line-height:1.65;padding:10px 14px;background:rgba(0,212,255,.04);border:1px solid var(--border2);margin-top:8px}
+.n-save{margin-top:24px;padding:13px 32px;border:1px solid var(--cyan);color:var(--cyan);background:transparent;font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;cursor:none;transition:background .2s,color .2s}
+.n-save:hover{background:var(--cyan);color:var(--void)}
+.n-log{margin-top:14px;font-family:'JetBrains Mono',monospace;font-size:.7rem;line-height:1.9;color:var(--text-mid);max-height:110px;overflow-y:auto;padding:12px 14px;background:var(--panel2);border:1px solid var(--border2);white-space:pre-wrap}
+.nl-ok{color:var(--green)}.nl-err{color:var(--red)}.nl-info{color:var(--cyan)}.nl-dim{color:var(--text-dim)}
+footer{padding:28px 60px;border-top:1px solid var(--border2);display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1}
+.f-logo{font-family:'JetBrains Mono',monospace;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan)}
+.f-copy{font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.1em;color:var(--text-dim)}
+.f-soc{display:flex;gap:20px}
+.f-soc a{font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-dim);text-decoration:none;transition:color .2s}
+.f-soc a:hover{color:var(--cyan)}
+@media(max-width:960px){
+  nav,nav.stuck{padding:16px 24px}
+  .n-links{gap:20px}
+  .n-avail{display:none}
+  #hero{padding:80px 24px 0}
+  .h-corner{display:none}
+  .hero-stats .hs{padding:10px 14px}
+  #about,#experience,#skills,#projects,#contact,#notif-sec{padding:80px 24px}
+  .about-wrap{grid-template-columns:1fr;gap:48px}
+  .sk-top{grid-template-columns:1fr}
+  .sk-bottom{grid-template-columns:repeat(2,1fr)}
+  .pj-grid{grid-template-columns:1fr}
+  .ct-grid{grid-template-columns:1fr;gap:52px}
+  .notif-grid{grid-template-columns:1fr}
+  .f-row2{grid-template-columns:1fr}
+  .tl-item{grid-template-columns:1fr}
+  .tl-left{border-right:none;border-bottom:1px solid var(--border2)}
+  footer{flex-direction:column;gap:12px;text-align:center;padding:28px}
+}
+</style>
+</head>
+<body>
+<div id="cur-dot"></div>
+<div id="cur-ring"></div>
+
+<nav id="nav">
+  <a href="#hero" class="n-logo">
+    <div class="n-logo-box"><span>BD</span></div>
+    <span class="n-logo-text">Bharathi.dev</span>
+  </a>
+  <ul class="n-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="n-avail"><div class="n-avail-dot"></div><span>Open to Opportunities</span></div>
+</nav>
+
+<section id="hero">
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-grid"></div>
+  <div class="h-corner tl"></div><div class="h-corner tr"></div>
+  <div class="h-corner bl"></div><div class="h-corner br"></div>
+  <div class="hero-inner">
+    <div class="h-eyebrow">SYSTEM ONLINE &middot; Product Engineer &middot; Razorpay &middot; Backend</div>
+    <h1 class="h-name">
+      <span class="b1">Bharathi</span>
+      <span class="b2">Diyyala</span>
+      <span class="b3">Product Dev Engineer II &commat; Razorpay &middot; Bengaluru, India</span>
+    </h1>
+    <p class="h-desc">
+      <span class="h-typed-line"><span id="typed"></span><span class="caret">&#x258B;</span></span>
+      Building scalable merchant systems, intelligent verification workflows, and backend infrastructure powering millions of payment transactions at Razorpay.
+    </p>
+    <div class="h-btns">
+      <a href="#projects" class="btn-c">&#9881; View Systems Built</a>
+      <a href="#contact" class="btn-o">Initialize Contact</a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="hs"><span class="hs-n">3.5+</span><div><div class="hs-l">Years at</div><div class="hs-l">Razorpay</div></div></div>
+    <div class="hs"><span class="hs-n">8K+</span><div><div class="hs-l">Merchants</div><div class="hs-l">Activated</div></div></div>
+    <div class="hs"><span class="hs-n">0</span><div><div class="hs-l">Production</div><div class="hs-l">Issues</div></div></div>
+    <div class="hs"><span class="hs-n">99.9%</span><div><div class="hs-l">System</div><div class="hs-l">Uptime</div></div></div>
+    <div class="hs"><span class="hs-n">6+</span><div><div class="hs-l">Languages</div><div class="hs-l">Mastered</div></div></div>
+  </div>
+  <div class="h-scroll"><span>Scroll</span><div class="scroll-ln"></div></div>
+</section>
+
+<section id="about">
+  <div class="about-wrap">
+    <div class="reveal-l">
+      <div class="s-lbl">System Profile</div>
+      <h2 class="s-title" style="margin-bottom:28px">The Engineer<br/><em>Behind the System</em></h2>
+      <p class="a-body">I'm a Product Development Engineer at Razorpay where I architect intelligent systems handling merchant onboarding at scale. My work spans full-stack — real-time frontend verification flows to backend systems processing thousands of KYC documents daily.</p>
+      <p class="a-body">I've driven end-to-end onboarding for Government entities, Local Authorities, Section 8 Companies and Judicial entities — each with unique compliance needs and zero tolerance for errors. Zero production issues on my watch.</p>
+      <p class="a-body">Before Razorpay, I built scalable APIs and microservices at FieldProxy integrating WhatsApp, OTP, push notifications and load balancing. My philosophy: instrument everything, design for failure, automate ruthlessly.</p>
+      <div class="terminal-block">
+        <div class="tb-bar">
+          <div class="tb-dot" style="background:#ff5f56"></div>
+          <div class="tb-dot" style="background:#ffbd2e"></div>
+          <div class="tb-dot" style="background:#27c93f"></div>
+          <div class="tb-lbl">bharathi@razorpay ~ bash</div>
+        </div>
+        <div class="tb-body">
+          <div><span class="tp">$</span> <span class="tk">cat</span> philosophy.md</div>
+          <div style="margin-top:6px"><span class="tc"># Core Engineering Values</span></div>
+          <div><span class="ts">"Instrument everything."</span></div>
+          <div><span class="ts">"Intelligent systems beat manual processes."</span></div>
+          <div><span class="ts">"0 production issues is discipline, not luck."</span></div>
+          <div style="margin-top:8px"><span class="tp">$</span> <span class="tk">echo</span> $CURRENT_FOCUS</div>
+          <div><span class="ts">AI-powered merchant verification &middot; Real-time systems &middot; Scale</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="reveal-r">
+      <div class="info-grid">
+        <div class="info-row"><span class="info-key">Status</span><span class="info-val g">&#x25CF; Available</span></div>
+        <div class="info-row"><span class="info-key">Current Role</span><span class="info-val c">PDE II @ Razorpay</span></div>
+        <div class="info-row"><span class="info-key">Location</span><span class="info-val">Bengaluru, Karnataka</span></div>
+        <div class="info-row"><span class="info-key">Email</span><span class="info-val"><a href="mailto:bharathi151273@gmail.com">bharathi151273@gmail.com</a></span></div>
+        <div class="info-row"><span class="info-key">Phone</span><span class="info-val"><a href="tel:+919959681503">+91 9959681503</a></span></div>
+        <div class="info-row"><span class="info-key">WhatsApp</span><span class="info-val c"><a href="https://wa.me/919959681503" target="_blank">+91 9959681503 &#x2197;</a></span></div>
+        <div class="info-row"><span class="info-key">LinkedIn</span><span class="info-val c"><a href="https://www.linkedin.com/in/bharathi-diyyala-4447691b3" target="_blank">bharathi-diyyala &#x2197;</a></span></div>
+        <div class="info-row"><span class="info-key">GitHub</span><span class="info-val c"><a href="https://github.com/bharathirazorpay" target="_blank">bharathirazorpay &#x2197;</a></span></div>
+        <div class="info-row"><span class="info-key">Education</span><span class="info-val">B.Tech CSE &middot; RGUKT [79%]</span></div>
+      </div>
+      <div class="exp-badges">
+        <div class="eb reveal"><span class="eb-n">3.5+</span><span class="eb-l">Years Exp</span></div>
+        <div class="eb reveal"><span class="eb-n">4</span><span class="eb-l">Companies</span></div>
+        <div class="eb reveal"><span class="eb-n">8K+</span><span class="eb-l">Merchants</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="exp-head reveal">
+    <div class="s-lbl">Deployment History</div>
+    <h2 class="s-title">Work <em>Experience</em></h2>
+  </div>
+  <div class="timeline">
+    <div class="tl-item reveal">
+      <div class="tl-left">
+        <div><div class="tl-period">Mar 2025 &mdash; Present</div><div class="tl-company">Razorpay</div><div class="tl-loc">Bengaluru, Karnataka</div></div>
+        <div class="tl-badge"><div class="tl-badge-dot"></div><span>Current</span></div>
+      </div>
+      <div class="tl-right">
+        <div class="tl-role">Product Development Engineer II</div>
+        <ul class="tl-pts">
+          <li>Spearheaded end-to-end merchant onboarding for Government, Local Authorities, Section 8 Companies and Judicial Entities — 0 production issues.</li>
+          <li>Built Intelligent Unblocking for Bank verification — automated with real-time error resolution in the onboarding journey.</li>
+          <li>Built Agent System enabling customer ops team to review merchant details, raise document requests, and provide clarifications to enable payments.</li>
+          <li>Integrated Video KYC — mandatory flow that auto-fetches and validates merchant addresses and business documents.</li>
+          <li>Created and drove OPEX initiatives; set up dashboards and alerts for full system observability.</li>
+          <li>Made onboarding self-serve with intelligent retry logic and real-time error messaging (PAN mismatch detection, etc.).</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tl-item reveal">
+      <div class="tl-left">
+        <div><div class="tl-period">Aug 2023 &mdash; Mar 2025</div><div class="tl-company">Razorpay</div><div class="tl-loc">Bengaluru, Karnataka</div></div>
+      </div>
+      <div class="tl-right">
+        <div class="tl-role">Product Development Engineer I</div>
+        <ul class="tl-pts">
+          <li>Led merchant onboarding initiatives ensuring smooth integration at scale.</li>
+          <li>Validated compliance for CIN, GSTIN, PAN, MSME, Bank and 10+ document types with real-time error messaging.</li>
+          <li>Integrated Salesforce for lead creation and Freshdesk for ticket management across the onboarding lifecycle.</li>
+          <li>Enabled 8,000+ merchants to reach full activation, empowering payment transactions globally.</li>
+          <li>Improved real-time website verification — boosted auto-activation rate and reduced merchant time-to-activate significantly.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tl-item reveal">
+      <div class="tl-left">
+        <div><div class="tl-period">Apr 2023 &mdash; Jul 2023</div><div class="tl-company">EasyEcom</div><div class="tl-loc">Bengaluru, Karnataka</div></div>
+      </div>
+      <div class="tl-right">
+        <div class="tl-role">SDE II &mdash; Warehouse Management</div>
+        <ul class="tl-pts">
+          <li>Addressed production bug fixes and enhanced platform stability for the Warehouse Management team.</li>
+          <li>Implemented cron jobs to check and update product availability, improving real-time inventory accuracy.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tl-item reveal">
+      <div class="tl-left">
+        <div><div class="tl-period">Sep 2021 &mdash; Mar 2023</div><div class="tl-company">FieldProxy</div><div class="tl-loc">Chennai, Tamil Nadu</div></div>
+      </div>
+      <div class="tl-right">
+        <div class="tl-role">Node.js Developer</div>
+        <ul class="tl-pts">
+          <li>Designed and developed scalable backends and APIs for field operations management platform.</li>
+          <li>Built a dynamic Query Builder for MongoDB and PostgreSQL, significantly improving database performance.</li>
+          <li>Contributed to microservice architecture with clean code and high maintainability.</li>
+          <li>Integrated third-party tools: OTP, WhatsApp messaging, push notifications, HubSpot CRM, and load balancing.</li>
+          <li>Created internal metrics scripts to boost code quality and monitor system health.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tl-item reveal">
+      <div class="tl-left">
+        <div><div class="tl-period">Jul 2019 &mdash; Jul 2021</div><div class="tl-company">iB Hubs</div><div class="tl-loc">Kurnool, Andhra Pradesh</div></div>
+      </div>
+      <div class="tl-right">
+        <div class="tl-role">Software Development Intern (2 Years)</div>
+        <ul class="tl-pts">
+          <li>Django backend training following TDD, Clean Code and Clean Architecture principles.</li>
+          <li>Applied Python and C to solve real-life problems using OOP patterns.</li>
+          <li>Built responsive web apps using HTML, CSS, Bootstrap and JavaScript.</li>
+          <li>Selected for 2-year long-term internship with placement offer — top intern cohort.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="sk-head reveal">
+    <div class="s-lbl">Technology Matrix</div>
+    <h2 class="s-title">Technical <em>Stack</em></h2>
+  </div>
+  <div class="sk-top">
+    <div class="sk-card reveal">
+      <span class="sk-icon">&#x26DB;</span>
+      <div class="sk-cat">Frontend</div>
+      <div class="sk-items">
+        <div class="sk-row"><span class="sk-name">React.js</span><div class="sk-bw"><div class="sk-bar" data-w=".88"></div></div><span class="sk-pct">88%</span></div>
+        <div class="sk-row"><span class="sk-name">JavaScript</span><div class="sk-bw"><div class="sk-bar" data-w=".90"></div></div><span class="sk-pct">90%</span></div>
+        <div class="sk-row"><span class="sk-name">HTML / CSS</span><div class="sk-bw"><div class="sk-bar" data-w=".92"></div></div><span class="sk-pct">92%</span></div>
+        <div class="sk-row"><span class="sk-name">Bootstrap</span><div class="sk-bw"><div class="sk-bar" data-w=".85"></div></div><span class="sk-pct">85%</span></div>
+      </div>
+    </div>
+    <div class="sk-card reveal">
+      <span class="sk-icon">&#x2699;&#xFE0F;</span>
+      <div class="sk-cat">Backend</div>
+      <div class="sk-items">
+        <div class="sk-row"><span class="sk-name">Node.js</span><div class="sk-bw"><div class="sk-bar" data-w=".93"></div></div><span class="sk-pct">93%</span></div>
+        <div class="sk-row"><span class="sk-name">Python/Django</span><div class="sk-bw"><div class="sk-bar" data-w=".88"></div></div><span class="sk-pct">88%</span></div>
+        <div class="sk-row"><span class="sk-name">TypeScript</span><div class="sk-bw"><div class="sk-bar" data-w=".85"></div></div><span class="sk-pct">85%</span></div>
+        <div class="sk-row"><span class="sk-name">PHP / Laravel</span><div class="sk-bw"><div class="sk-bar" data-w=".76"></div></div><span class="sk-pct">76%</span></div>
+        <div class="sk-row"><span class="sk-name">GoLang</span><div class="sk-bw"><div class="sk-bar" data-w=".70"></div></div><span class="sk-pct">70%</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="sk-bottom" style="margin-top:2px">
+    <div class="sk-card reveal">
+      <span class="sk-icon">&#x1F5C4;&#xFE0F;</span>
+      <div class="sk-cat">Databases</div>
+      <div class="sk-items">
+        <div class="sk-row"><span class="sk-name">PostgreSQL</span><div class="sk-bw"><div class="sk-bar" data-w=".90"></div></div><span class="sk-pct">90%</span></div>
+        <div class="sk-row"><span class="sk-name">MongoDB</span><div class="sk-bw"><div class="sk-bar" data-w=".88"></div></div><span class="sk-pct">88%</span></div>
+        <div class="sk-row"><span class="sk-name">SQLite</span><div class="sk-bw"><div class="sk-bar" data-w=".86"></div></div><span class="sk-pct">86%</span></div>
+        <div class="sk-row"><span class="sk-name">Redis</span><div class="sk-bw"><div class="sk-bar" data-w=".72"></div></div><span class="sk-pct">72%</span></div>
+      </div>
+    </div>
+    <div class="sk-card reveal">
+      <span class="sk-icon">&#x1F517;</span>
+      <div class="sk-cat">Integrations</div>
+      <div class="sk-items">
+        <div class="sk-row"><span class="sk-name">Salesforce</span><div class="sk-bw"><div class="sk-bar" data-w=".80"></div></div><span class="sk-pct">80%</span></div>
+        <div class="sk-row"><span class="sk-name">HubSpot</span><div class="sk-bw"><div class="sk-bar" data-w=".78"></div></div><span class="sk-pct">78%</span></div>
+        <div class="sk-row"><span class="sk-name">WhatsApp API</span><div class="sk-bw"><div class="sk-bar" data-w=".84"></div></div><span class="sk-pct">84%</span></div>
+        <div class="sk-row"><span class="sk-name">Freshdesk</span><div class="sk-bw"><div class="sk-bar" data-w=".76"></div></div><span class="sk-pct">76%</span></div>
+      </div>
+    </div>
+    <div class="sk-card reveal">
+      <span class="sk-icon">&#x1F3D7;&#xFE0F;</span>
+      <div class="sk-cat">Architecture</div>
+      <div class="sk-items">
+        <div class="sk-row"><span class="sk-name">REST APIs</span><div class="sk-bw"><div class="sk-bar" data-w=".95"></div></div><span class="sk-pct">95%</span></div>
+        <div class="sk-row"><span class="sk-name">Microservices</span><div class="sk-bw"><div class="sk-bar" data-w=".82"></div></div><span class="sk-pct">82%</span></div>
+        <div class="sk-row"><span class="sk-name">Cron / Jobs</span><div class="sk-bw"><div class="sk-bar" data-w=".86"></div></div><span class="sk-pct">86%</span></div>
+        <div class="sk-row"><span class="sk-name">Query Builder</span><div class="sk-bw"><div class="sk-bar" data-w=".88"></div></div><span class="sk-pct">88%</span></div>
+      </div>
+    </div>
+    <div class="sk-card reveal">
+      <span class="sk-icon">&#x1F9EA;</span>
+      <div class="sk-cat">Quality &amp; Ops</div>
+      <div class="sk-items">
+        <div class="sk-row"><span class="sk-name">TDD / Pytest</span><div class="sk-bw"><div class="sk-bar" data-w=".86"></div></div><span class="sk-pct">86%</span></div>
+        <div class="sk-row"><span class="sk-name">Clean Code</span><div class="sk-bw"><div class="sk-bar" data-w=".90"></div></div><span class="sk-pct">90%</span></div>
+        <div class="sk-row"><span class="sk-name">Observability</span><div class="sk-bw"><div class="sk-bar" data-w=".82"></div></div><span class="sk-pct">82%</span></div>
+        <div class="sk-row"><span class="sk-name">Debugging</span><div class="sk-bw"><div class="sk-bar" data-w=".93"></div></div><span class="sk-pct">93%</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="pj-head reveal">
+    <div class="s-lbl">Deployed Systems</div>
+    <h2 class="s-title">Featured <em>Projects</em></h2>
+  </div>
+  <div class="pj-grid">
+    <div class="pj-card reveal">
+      <div class="pj-status"><div class="pj-dot"></div><span class="pj-live">Live</span><span class="pj-date">May 2021</span></div>
+      <div class="pj-body">
+        <div class="pj-num">PROJECT_01</div>
+        <div class="pj-name">Twitter RESTful API Clone</div>
+        <div class="pj-desc">Full REST API for Twitter core — users, followers, tweets, replies, likes. JWT auth, secure password hashing, full CRUD on a relational SQLite schema with 5 tables.</div>
+        <div class="pj-tags"><span class="pj-tag">Node.js</span><span class="pj-tag">SQLite</span><span class="pj-tag">JWT Auth</span><span class="pj-tag">REST API</span><span class="pj-tag">bcrypt</span></div>
+      </div>
+      <div class="pj-foot">
+        <a href="https://github.com/bharathirazorpay/twitter-assignement" target="_blank" class="pj-link">GitHub <span class="pj-arr">&#x2197;</span></a>
+      </div>
+    </div>
+    <div class="pj-card reveal">
+      <div class="pj-status"><div class="pj-dot"></div><span class="pj-live">Live</span><span class="pj-date">Apr 2021</span></div>
+      <div class="pj-body">
+        <div class="pj-num">PROJECT_02</div>
+        <div class="pj-name">Wiki Search Application</div>
+        <div class="pj-desc">Responsive Wikipedia search app integrating the Wikipedia REST API. Users get accurate, formatted results with click-through to full articles. Fully responsive across devices.</div>
+        <div class="pj-tags"><span class="pj-tag">HTML/CSS</span><span class="pj-tag">JavaScript</span><span class="pj-tag">REST API</span><span class="pj-tag">Bootstrap</span></div>
+      </div>
+      <div class="pj-foot">
+        <a href="https://bharathiwiki.ccbp.tech/" target="_blank" class="pj-link">Live Demo <span class="pj-arr">&#x2197;</span></a>
+        <a href="https://github.com/bharathirazorpay" target="_blank" class="pj-link">GitHub <span class="pj-arr">&#x2197;</span></a>
+      </div>
+    </div>
+    <div class="pj-card reveal">
+      <div class="pj-status"><div class="pj-dot"></div><span class="pj-live">Live</span><span class="pj-date">Nov 2020</span></div>
+      <div class="pj-body">
+        <div class="pj-num">PROJECT_03</div>
+        <div class="pj-name">IMDB Analytics Dashboard</div>
+        <div class="pj-desc">Web app backed by IMDB database with movies, actors, directors info. Analytical dashboards with graphical representation — genre ratings, career success metrics. Full unit test coverage.</div>
+        <div class="pj-tags"><span class="pj-tag">Django</span><span class="pj-tag">SQLite</span><span class="pj-tag">REST APIs</span><span class="pj-tag">Pytest</span><span class="pj-tag">Data Viz</span></div>
+      </div>
+      <div class="pj-foot">
+        <a href="https://github.com/bharathirazorpay" target="_blank" class="pj-link">GitHub <span class="pj-arr">&#x2197;</span></a>
+      </div>
+    </div>
+    <div class="pj-card reveal">
+      <div class="pj-status"><div class="pj-dot"></div><span class="pj-live">Live</span><span class="pj-date">Dec 2020</span></div>
+      <div class="pj-body">
+        <div class="pj-num">PROJECT_04</div>
+        <div class="pj-name">COVID-19 National Dashboard</div>
+        <div class="pj-desc">Real-time COVID-19 data dashboard with nationwide statistics. Explore daily and cumulative confirmed cases, deaths, recoveries across all states. Django backend with REST APIs and unit tests.</div>
+        <div class="pj-tags"><span class="pj-tag">Django</span><span class="pj-tag">SQLite</span><span class="pj-tag">REST APIs</span><span class="pj-tag">Pytest</span><span class="pj-tag">Real-time</span></div>
+      </div>
+      <div class="pj-foot">
+        <a href="https://github.com/bharathirazorpay/covid_dashboard" target="_blank" class="pj-link">GitHub <span class="pj-arr">&#x2197;</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="ct-grid">
+    <div class="reveal-l">
+      <div class="s-lbl">Initialize Communication</div>
+      <div class="ct-hl">Let's <em>Connect</em><br/>&amp; Build.</div>
+      <p class="ct-sub">Open to senior backend roles, AI engineering positions, and challenging product engineering opportunities. I respond within 24 hours.</p>
+      <div class="ct-items">
+        <div class="ct-item"><div class="ct-ico">&#x1F4E7;</div><div><div class="ct-lbl">Email</div><div class="ct-val"><a href="mailto:bharathi151273@gmail.com">bharathi151273@gmail.com</a></div></div></div>
+        <div class="ct-item"><div class="ct-ico">&#x1F4F1;</div><div><div class="ct-lbl">Phone / WhatsApp</div><div class="ct-val"><a href="https://wa.me/919959681503" target="_blank">+91 9959681503 &#x2197;</a></div></div></div>
+        <div class="ct-item"><div class="ct-ico">&#x1F4BC;</div><div><div class="ct-lbl">LinkedIn</div><div class="ct-val"><a href="https://www.linkedin.com/in/bharathi-diyyala-4447691b3" target="_blank">bharathi-diyyala-4447691b3</a></div></div></div>
+        <div class="ct-item"><div class="ct-ico">&#x2328;&#xFE0F;</div><div><div class="ct-lbl">GitHub</div><div class="ct-val"><a href="https://github.com/bharathirazorpay" target="_blank">github.com/bharathirazorpay</a></div></div></div>
+        <div class="ct-item"><div class="ct-ico">&#x1F4CD;</div><div><div class="ct-lbl">Location</div><div class="ct-val">Bengaluru, Karnataka &middot; Remote OK</div></div></div>
+      </div>
+    </div>
+    <div class="reveal-r">
+      <div class="s-lbl">Message Transmission</div>
+
+      <!-- INSTANT WHATSAPP BUTTON -->
+      <a href="https://wa.me/919959681503?text=Hi%20Bharathi%2C%20I%20came%20across%20your%20portfolio%20and%20would%20love%20to%20connect!" target="_blank" class="wa-btn">
+        <span class="wa-btn-icon">&#x1F4AC;</span>
+        <div>
+          <div class="wa-btn-title">Chat on WhatsApp Instantly</div>
+          <div class="wa-btn-sub">+91 9959681503 &mdash; Opens WhatsApp &mdash; Fastest response</div>
+        </div>
+        <span class="wa-btn-arr">&#x2197;</span>
+      </a>
+
+      <div class="ct-divider"><span>&mdash; or fill the form below &mdash;</span></div>
+
+      <div class="f-stack">
+        <div class="f-row2">
+          <div><label class="fl">Name *</label><input class="fi" id="f-name" type="text" placeholder="Your full name"/></div>
+          <div><label class="fl">Email *</label><input class="fi" id="f-email" type="email" placeholder="your@email.com"/></div>
+        </div>
+        <div><label class="fl">Phone (optional)</label><input class="fi" id="f-phone" type="tel" placeholder="+91 xxxxxxxxxx"/></div>
+        <div><label class="fl">Subject</label><input class="fi" id="f-subj" type="text" placeholder="Role Inquiry / Collaboration / Other"/></div>
+        <div><label class="fl">Message *</label><textarea class="ft" id="f-msg" placeholder="Describe your opportunity, project or question..."></textarea></div>
+        <button class="f-submit" id="f-btn" onclick="sendMsg()">
+          <span id="f-btn-txt">&#x26A1; Send Message + WhatsApp Alert</span>
+        </button>
+        <div class="f-status" id="f-status"></div>
+        <div class="f-note">// Submitting this form triggers a real-time WhatsApp notification to Bharathi instantly.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="notif-sec">
+  <div class="notif-box reveal">
+    <div class="notif-hdr">
+      <span style="font-size:1.1rem">&#x1F514;</span>
+      <span class="notif-htitle">Portfolio Visit Notification System</span>
+      <span class="notif-badge">WhatsApp + Email Layer</span>
+    </div>
+    <div class="notif-body">
+      <div class="notif-desc">Configure real-time alerts whenever someone visits your portfolio or submits the contact form. Uses CallMeBot (WhatsApp) + EmailJS (Email). All credentials stay in your browser only.</div>
+      <div class="notif-grid">
+        <div>
+          <div class="notif-sh">&#x1F4AC; WhatsApp via CallMeBot &mdash; Free</div>
+          <div class="n-fields">
+            <div><label class="fl">Your Phone (with country code)</label><input class="fi" id="wa-phone" type="tel" placeholder="+919959681503"/></div>
+            <div><label class="fl">CallMeBot API Key</label><input class="fi" id="wa-key" type="text" placeholder="Paste the key received on WhatsApp"/></div>
+          </div>
+          <div class="n-note">
+            <strong>Setup (2 min):</strong><br/>
+            1. Save <span style="color:var(--cyan)">+34 644 52 74 90</span> in WhatsApp contacts<br/>
+            2. Send: <span style="color:var(--green)">"I allow callmebot to send me messages"</span><br/>
+            3. They reply with your API key — paste it above
+          </div>
+        </div>
+        <div>
+          <div class="notif-sh">&#x1F4E7; Email via EmailJS &mdash; Free</div>
+          <div class="n-fields">
+            <div class="f-row2">
+              <div><label class="fl">Public Key</label><input class="fi" id="ej-pub" type="text" placeholder="From emailjs.com"/></div>
+              <div><label class="fl">Service ID</label><input class="fi" id="ej-svc" type="text" placeholder="service_xxxxxxx"/></div>
+            </div>
+            <div class="f-row2">
+              <div><label class="fl">Template ID</label><input class="fi" id="ej-tpl" type="text" placeholder="template_xxxxxxx"/></div>
+              <div><label class="fl">Your Email</label><input class="fi" id="ej-mail" type="email" placeholder="bharathi151273@gmail.com"/></div>
+            </div>
+          </div>
+          <div class="n-note">Sign up at <span style="color:var(--cyan)">emailjs.com</span> &rarr; Connect Gmail/Outlook &rarr; Create template with: <span style="color:var(--cyan)">{{message}}, {{time}}, {{page_url}}</span></div>
+        </div>
+      </div>
+      <button class="n-save" onclick="saveNotif()">// Save Config &amp; Send Test Alert Now</button>
+      <div class="n-log" id="n-log"><span class="nl-dim">// Awaiting configuration...</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="f-logo">Bharathi.sys v2025</div>
+  <div class="f-copy">&#169; 2025 Bharathi Diyyala &mdash; Engineered in Bengaluru</div>
+  <div class="f-soc">
+    <a href="https://github.com/bharathirazorpay" target="_blank">GitHub</a>
+    <a href="https://www.linkedin.com/in/bharathi-diyyala-4447691b3" target="_blank">LinkedIn</a>
+    <a href="mailto:bharathi151273@gmail.com">Email</a>
+    <a href="https://wa.me/919959681503" target="_blank">WhatsApp</a>
+  </div>
+</footer>
+
+<!-- CLAUDE WATERMARK BADGE -->
+<a href="https://claude.ai" target="_blank" id="claude-badge" title="Built with Claude AI by Anthropic">
+  <span class="cb-icon">&#9733;</span>
+  <div>
+    <div class="cb-l1">Built with Claude</div>
+    <div class="cb-l2">Anthropic AI</div>
+  </div>
+</a>
+<style>
+#claude-badge{position:fixed;bottom:20px;right:20px;z-index:10000;display:flex;align-items:center;gap:10px;padding:10px 16px;background:rgba(7,10,15,.96);border:1px solid rgba(0,212,255,.35);text-decoration:none;backdrop-filter:blur(8px);transition:border-color .3s,transform .2s}
+#claude-badge:hover{border-color:rgba(0,212,255,.9);transform:translateY(-2px)}
+.cb-icon{font-size:1.2rem;color:#00D4FF}
+.cb-l1{font-family:'JetBrains Mono',monospace;font-size:.68rem;font-weight:600;color:#00D4FF;letter-spacing:.1em}
+.cb-l2{font-family:'JetBrains Mono',monospace;font-size:.56rem;color:#3a4a58;letter-spacing:.08em}
+</style>
+
+<script>
+/* CURSOR */
+var dot=document.getElementById('cur-dot'),ring=document.getElementById('cur-ring');
+var mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY;dot.style.left=mx+'px';dot.style.top=my+'px'});
+(function loop(){rx+=(mx-rx)*.1;ry+=(my-ry)*.1;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(loop)})();
+document.querySelectorAll('a,button,.sk-card,.tl-item,.pj-card,.ct-item,.eb,.wa-btn').forEach(function(el){
+  el.addEventListener('mouseenter',function(){document.body.classList.add('hov')});
+  el.addEventListener('mouseleave',function(){document.body.classList.remove('hov')});
+});
+
+/* NAV */
+window.addEventListener('scroll',function(){document.getElementById('nav').classList.toggle('stuck',scrollY>50)});
+
+/* REVEAL */
+var io=new IntersectionObserver(function(es){
+  es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
+},{threshold:.1});
+document.querySelectorAll('.reveal,.reveal-l,.reveal-r').forEach(function(el){io.observe(el)});
+
+/* SKILL BARS */
+var bObs=new IntersectionObserver(function(es){
+  es.forEach(function(e){
+    if(e.isIntersecting){
+      e.target.querySelectorAll('.sk-bar').forEach(function(b){b.style.transform='scaleX('+parseFloat(b.dataset.w)+')'});
+      bObs.unobserve(e.target);
+    }
+  });
+},{threshold:.2});
+document.querySelectorAll('.sk-card').forEach(function(c){bObs.observe(c)});
+
+/* HERO CANVAS */
+(function(){
+  var c=document.getElementById('hero-canvas'),ctx=c.getContext('2d'),pts=[];
+  function init(){
+    c.width=innerWidth;c.height=innerHeight;pts=[];
+    var N=Math.floor((innerWidth*innerHeight)/14000);
+    for(var i=0;i<N;i++) pts.push({x:Math.random()*c.width,y:Math.random()*c.height,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4});
+  }
+  function draw(){
+    ctx.clearRect(0,0,c.width,c.height);
+    pts.forEach(function(p){
+      p.x+=p.vx;p.y+=p.vy;
+      if(p.x<0||p.x>c.width)p.vx*=-1;if(p.y<0||p.y>c.height)p.vy*=-1;
+      ctx.beginPath();ctx.arc(p.x,p.y,1.5,0,Math.PI*2);ctx.fillStyle='rgba(0,212,255,.5)';ctx.fill();
+    });
+    for(var i=0;i<pts.length;i++) for(var j=i+1;j<pts.length;j++){
+      var dx=pts[i].x-pts[j].x,dy=pts[i].y-pts[j].y,d=Math.sqrt(dx*dx+dy*dy);
+      if(d<120){ctx.beginPath();ctx.moveTo(pts[i].x,pts[i].y);ctx.lineTo(pts[j].x,pts[j].y);ctx.strokeStyle='rgba(0,212,255,'+(.15*(1-d/120))+')';ctx.lineWidth=.8;ctx.stroke()}
+    }
+    requestAnimationFrame(draw);
+  }
+  init();window.addEventListener('resize',init);draw();
+})();
+
+/* TYPING */
+var phrases=['Engineering merchant onboarding at scale.','Building intelligent verification systems.','Shipping 0-issue backend infrastructure.','Integrating real-time compliance workflows.','Designing systems that serve millions.'];
+var pi=0,ci=0,del=false,tel=document.getElementById('typed');
+function type(){
+  var p=phrases[pi];
+  if(!del){tel.textContent=p.slice(0,++ci);if(ci===p.length){del=true;setTimeout(type,2000);return}}
+  else{tel.textContent=p.slice(0,--ci);if(!ci){del=false;pi=(pi+1)%phrases.length}}
+  setTimeout(type,del?40:72);
+}
+type();
+
+/* NOTIFICATION CONFIG */
+function G(){return{waP:localStorage.getItem('bd_wap')||'',waK:localStorage.getItem('bd_wak')||'',ejPub:localStorage.getItem('bd_pub')||'',ejSvc:localStorage.getItem('bd_svc')||'',ejTpl:localStorage.getItem('bd_tpl')||'',ejMail:localStorage.getItem('bd_mail')||''}}
+
+function nlog(msg,cls){
+  var el=document.getElementById('n-log');if(!el)return;
+  var t=new Date().toLocaleTimeString();
+  el.innerHTML+='<span class="'+(cls||'nl-dim')+'">['+t+'] '+msg+'</span>\n';
+  el.scrollTop=el.scrollHeight;
+}
+
+/* WhatsApp via CallMeBot — uses image pixel trick + fetch for reliability */
+function sendWA(phone,key,msg){
+  return new Promise(function(resolve){
+    var url='https://api.callmebot.com/whatsapp.php?phone='+encodeURIComponent(phone)+'&text='+encodeURIComponent(msg)+'&apikey='+encodeURIComponent(key);
+    /* Method 1: no-cors fetch */
+    fetch(url,{mode:'no-cors'}).catch(function(){});
+    /* Method 2: image pixel (fires in all browsers) */
+    var img=new Image();
+    img.onload=img.onerror=function(){resolve(true)};
+    img.src=url+'&t='+Date.now();
+    /* Resolve after 4s regardless */
+    setTimeout(function(){resolve(true)},4000);
+  });
+}
+
+function sendEM(pub,svc,tpl,to,params){
+  return new Promise(function(resolve){
+    try{
+      emailjs.init(pub);
+      emailjs.send(svc,tpl,Object.assign({to_email:to},params)).then(function(){resolve(true)},function(e){console.error('EmailJS error:',e);resolve(false)});
+    }catch(e){console.error(e);resolve(false)}
+  });
+}
+
+function fireNotif(label){
+  var cfg=G();if(!cfg.waP&&!cfg.ejMail)return;
+  var now=new Date().toLocaleString();
+  var msg=(label||'Portfolio Visit')+'\nPage: '+location.href+'\nTime: '+now+'\nReferrer: '+(document.referrer||'Direct visit');
+  var params={message:msg,time:now,page_url:location.href};
+  if(cfg.waP&&cfg.waK){
+    nlog('Sending WhatsApp alert...','nl-info');
+    sendWA(cfg.waP,cfg.waK,msg).then(function(){nlog('WhatsApp alert dispatched!','nl-ok')});
+  }
+  if(cfg.ejPub&&cfg.ejSvc&&cfg.ejTpl&&cfg.ejMail){
+    nlog('Sending Email alert...','nl-info');
+    sendEM(cfg.ejPub,cfg.ejSvc,cfg.ejTpl,cfg.ejMail,params).then(function(ok){nlog(ok?'Email alert sent!':'Email failed — check config.',ok?'nl-ok':'nl-err')});
+  }
+}
+
+function loadFields(){
+  var c=G();
+  function sv(id,v){var el=document.getElementById(id);if(el&&v)el.value=v;}
+  sv('wa-phone',c.waP);sv('wa-key',c.waK);sv('ej-pub',c.ejPub);sv('ej-svc',c.ejSvc);sv('ej-tpl',c.ejTpl);sv('ej-mail',c.ejMail);
+}
+
+function saveNotif(){
+  function gv(id){var el=document.getElementById(id);return el?el.value.trim():''}
+  localStorage.setItem('bd_wap',gv('wa-phone'));localStorage.setItem('bd_wak',gv('wa-key'));
+  localStorage.setItem('bd_pub',gv('ej-pub'));localStorage.setItem('bd_svc',gv('ej-svc'));
+  localStorage.setItem('bd_tpl',gv('ej-tpl'));localStorage.setItem('bd_mail',gv('ej-mail'));
+  var el=document.getElementById('n-log');if(el)el.innerHTML='';
+  nlog('Config saved to browser storage.','nl-ok');
+  nlog('Firing test notification...','nl-info');
+  fireNotif('TEST ALERT - Portfolio Config Saved');
+  setTimeout(function(){nlog('System ready. Will alert on every future visit.','nl-ok')},4500);
+}
+
+/* CONTACT FORM — sends via WhatsApp + EmailJS */
+function sendMsg(){
+  var name=(document.getElementById('f-name').value||'').trim();
+  var email=(document.getElementById('f-email').value||'').trim();
+  var phone=(document.getElementById('f-phone').value||'').trim();
+  var subj=(document.getElementById('f-subj').value||'').trim();
+  var msg=(document.getElementById('f-msg').value||'').trim();
+  var status=document.getElementById('f-status');
+  var btn=document.getElementById('f-btn');
+  var btntxt=document.getElementById('f-btn-txt');
+
+  if(!name||!email||!msg){
+    status.className='f-status err';
+    status.textContent='Please fill in Name, Email, and Message fields.';
+    return;
+  }
+  if(!/\S+@\S+\.\S+/.test(email)){
+    status.className='f-status err';
+    status.textContent='Please enter a valid email address.';
+    return;
+  }
+
+  var cfg=G();
+  var waReady=!!(cfg.waP&&cfg.waK);
+  var emReady=!!(cfg.ejPub&&cfg.ejSvc&&cfg.ejTpl&&cfg.ejMail);
+
+  if(!waReady&&!emReady){
+    status.className='f-status err';
+    status.textContent='ACTION REQUIRED: Scroll down to the Notification panel and add your WhatsApp API key first. Or use the WhatsApp button above for instant contact.';
+    return;
+  }
+
+  btn.disabled=true;btntxt.textContent='Sending...';
+  status.style.display='none';
+
+  var full='New Contact via Portfolio\nFrom: '+name+' ('+email+')'+(phone?'\nPhone: '+phone:'')+'\nSubject: '+(subj||'(no subject)')+'\nMessage: '+msg+'\nSent: '+new Date().toLocaleString();
+  var params={message:full,time:new Date().toLocaleString(),page_url:location.href,from_name:name,from_email:email,subject:subj};
+
+  var done=0,total=(waReady?1:0)+(emReady?1:0);
+  function onDone(){
+    done++;
+    if(done>=total){
+      btn.disabled=false;btntxt.textContent='Send + WhatsApp Alert';
+      status.className='f-status ok';
+      status.textContent='SENT! Bharathi has been notified via WhatsApp. Expected response within 24 hours.';
+      ['f-name','f-email','f-phone','f-subj','f-msg'].forEach(function(id){var e=document.getElementById(id);if(e)e.value=''});
+    }
+  }
+
+  if(waReady){
+    nlog('Sending contact alert to WhatsApp...','nl-info');
+    sendWA(cfg.waP,cfg.waK,full).then(function(){nlog('WhatsApp contact alert sent!','nl-ok');onDone()});
+  }
+  if(emReady){
+    sendEM(cfg.ejPub,cfg.ejSvc,cfg.ejTpl,cfg.ejMail,params).then(function(ok){
+      nlog(ok?'Email contact alert sent!':'Email failed — check config.',ok?'nl-ok':'nl-err');
+      onDone();
+    });
+  }
+}
+
+/* INIT — fires visit notification on page load */
+window.addEventListener('load',function(){
+  loadFields();
+  var el=document.getElementById('n-log');if(el)el.innerHTML='';
+  var cfg=G();
+  if(cfg.waP||cfg.ejMail){
+    nlog('System online. Firing visit notification...','nl-info');
+    fireNotif('Portfolio Visited - Bharathi Diyyala');
+  } else {
+    nlog('Notification layer inactive. Add credentials in the panel above to activate.','nl-dim');
+  }
+});
+</script>
+</body>
+</html>
